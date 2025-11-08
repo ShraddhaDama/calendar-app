@@ -1,0 +1,99 @@
+[
+  {
+    "title": "Doctor Appointment",
+    "date": "2025-11-10",
+    "time": "11:00 AM",
+    "duration": "45 mins"
+  },
+   {
+    "title": "Ganesha Temple Visit",
+    "date": "2025-11-02",
+    "time": "06:00 PM",
+    "duration": "1 hours"
+  },
+   {
+    "title": "Birthday",
+    "date": "2025-11-19",
+    "time": "06:00 PM",
+    "duration": "1 hours"
+  },
+   {
+    "title": "Project",
+    "date": "2025-11-08",
+    "time": "06:00 PM",
+    "duration": "1 hours"
+  },
+   {
+    "title": "UI Design",
+    "date": "2025-11-10",
+    "time": "06:00 PM",
+    "duration": "2 hours"
+  },
+  {
+    "title": "Team Sync-up",
+    "date": "2025-11-11",
+    "time": "2:00 PM",
+    "duration": "1 hour"
+  },
+  
+   {
+    "title": "Code Review",
+    "date": "2025-11-16",
+    "time": "09:00 PM",
+    "duration": "2 hours"
+  },
+   {
+    "title": "Team Dinner",
+    "date": "2025-11-22",
+    "time": "08:00 PM",
+    "duration": "3 hours"
+  },
+  {
+    "title": "Yoga",
+    "date": "2025-11-23",
+    "time": "06:30 AM",
+    "duration": "1 hour"
+  },
+   {
+    "title": "Hackathon Results",
+    "date": "2025-11-27",
+    "time": "04:00 PM",
+    "duration": "1 hour"
+  },
+  {
+    "title": "Family Gathering",
+    "date": "2025-11-30",
+    "time": "05:00 PM",
+    "duration": "4 hours"
+  },
+   {
+    "title": "BEL Results",
+    "date": "2025-12-30",
+    "time": "06:00 PM",
+    "duration": "4 hours"
+  },
+   {
+    "title": "Gate Preparation",
+    "date": "2025-12-10",
+    "time": "06:00 AM",
+    "duration": "6 hours"
+  },
+   {
+    "title": "Team Lunch",
+    "date": "2025-12-02",
+    "time": "06:00 PM",
+    "duration": "1 hours"
+  },
+   {
+    "title": "Meeting",
+    "date": "2025-12-07",
+    "time": "08:00 PM",
+    "duration": "2 hours"
+  },
+  {
+    "title": "Photography Workshop",
+    "date": "2025-11-15",
+    "time": "10:30 AM",
+    "duration": "2 hours"
+  }
+]

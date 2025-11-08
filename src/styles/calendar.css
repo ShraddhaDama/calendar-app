@@ -1,0 +1,144 @@
+/* Light gradient background */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dbeafe, #eef2ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: "Poppins", sans-serif;
+  padding: 2rem;
+}
+
+.app-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 2rem;
+}
+
+.app-footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Calendar box */
+.calendar-wrapper {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 2rem;
+  transition: transform 0.3s ease;
+}
+
+.calendar-wrapper:hover {
+  transform: scale(1.01);
+}
+
+/* Header */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.month-label {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.nav-btn {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #bfdbfe;
+}
+
+/* Grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.7rem;
+  text-align: center;
+}
+
+.day-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+.calendar-cell {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0.6rem;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  border: 1px solid #e2e8f0;
+  transition: all 0.25s ease-in-out;
+}
+
+.calendar-cell:hover {
+  background: #f0f9ff;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.today {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+
+.date-number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 0.4rem;
+}
+
+.event-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.event-chip {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.4rem;
+  border-radius: 6px;
+  color: #1e293b;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.color-1 { background-color: #bfdbfe; }
+.color-2 { background-color: #bbf7d0; }
+.color-3 { background-color: #fde68a; }
+.color-4 { background-color: #fecaca; }
+
+.no-event {
+  color: #cbd5e1;
+  font-size: 0.7rem;
+  margin-top: auto;
+}
